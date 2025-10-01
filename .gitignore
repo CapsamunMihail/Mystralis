@@ -1,3 +1,11 @@
-# Godot 4+ specific ignores
-.godot/
-/android/
+# Godot
+.import/
+export.cfg
+export_presets.cfg
+
+# Системные файлы
+.DS_Store
+Thumbs.db
+
+# Логи и временные файлы
+*.log
